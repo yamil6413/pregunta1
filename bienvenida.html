@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenida</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <div class="titulo">
+        BIENVENIDA
+    </div>
+
+    <div class="contenedor">
+
+        <div class="menu">
+
+            <h2>MENU</h2>
+
+            <a href="index.html">
+                <button>INICIO</button>
+            </a>
+
+            <br><br>
+
+            <a href="perfil.html">
+                <button>PERFIL</button>
+            </a>
+
+        </div>
+
+        <div class="contenido">
+
+            <div class="carrusel">
+
+                <img
+                    id="imagenCarrusel"
+                    src="img/images 1.jpg"
+                    alt="Mundial 2026">
+
+            </div>
+
+        </div>
+
+        <div class="publicidad">
+
+            <h2>PUBLICIDAD</h2>
+
+            <img
+                src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+                alt="Publicidad">
+
+        </div>
+
+    </div>
+
+    <div class="pie">
+        Diseñado por: Yamil Adrián Valdivia Coaquira
+    </div>
+
+    <script>
+
+        let imagenes = [
+
+            "img/images 1.jpg",
+            "img/images 2.jpg",
+            "img/images 3.jpg",
+            "img/images 4.jpg",
+            "img/images 5.jpg"
+
+        ];
+
+        let indice = 0;
+
+        setInterval(function () {
+
+            indice++;
+
+            if (indice >= imagenes.length) {
+                indice = 0;
+            }
+
+            document.getElementById("imagenCarrusel").src =
+                imagenes[indice];
+
+        }, 2000);
+
+    </script>
+
+</body>
+
+</html>

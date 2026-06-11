@@ -1,0 +1,94 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    margin:20px;
+}
+
+.titulo{
+    border:2px solid black;
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+    padding:15px;
+}
+
+.contenedor{
+    display:flex;
+    height:500px;
+    border-left:2px solid black;
+    border-right:2px solid black;
+    border-bottom:2px solid black;
+}
+
+.menu{
+    width:20%;
+    border-right:2px solid black;
+    text-align:center;
+    padding:20px;
+}
+
+.menu button{
+    width:140px;
+    padding:10px;
+    cursor:pointer;
+}
+
+.contenido{
+    width:60%;
+    padding:20px;
+    text-align:center;
+    overflow:hidden;
+}
+
+.publicidad{
+    width:20%;
+    border-left:2px solid black;
+    text-align:center;
+    padding:20px;
+}
+
+.publicidad img{
+    width:150px;
+}
+
+.pie{
+    border:2px solid black;
+    text-align:center;
+    padding:10px;
+    font-weight:bold;
+}
+
+.carrusel{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:350px;
+}
+
+.carrusel img{
+    width:500px;
+    height:280px;
+    object-fit:cover;
+    border:2px solid black;
+}
+
+.grilla{
+    display:grid;
+    grid-template-columns:repeat(5,60px);
+    grid-template-rows:repeat(5,60px);
+    justify-content:center;
+    margin-top:20px;
+}
+
+.grilla div{
+    border:1px solid black;
+}
+
+.amarillo{
+    background:yellow;
+}
